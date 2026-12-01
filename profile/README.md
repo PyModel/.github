@@ -12,15 +12,14 @@ Open-source tools for coding agents, UI engineering, and verifiable AI workflows
 
 ## Featured
 
-<a href="https://github.com/PyModel/jev-judge-mcp"><img src="jev-card.svg" alt="jev-judge-mcp: typed judgment tools for MCP agents. Model judges, policy decides: auto, review, or escalate." width="100%" /></a>
+<a href="https://github.com/PyModel/verdict"><img src="verdict-card.svg" alt="Verdict: local judgment tools for coding agents. Decider Flash v1.3 runs on your Mac and answers over MCP: auto, review, or escalate." width="100%" /></a>
 
 ```sh
-uvx --from 'jev-judge-mcp[typesafe]' jev-judge-mcp setup     # verify and store your TypeSafe key
-uvx --from 'jev-judge-mcp[typesafe]' jev-judge-mcp install   # add the server to your agents
-uvx --from 'jev-judge-mcp[typesafe]' jev-judge-mcp doctor    # check the configuration, offline
+npm install -g @pymodel/verdict-mcp                                   # 12 judgment tools over MCP
+claude mcp add verdict -e JEV_API_BASE_URL=http://127.0.0.1:8012/v1/systemone -- verdict-mcp
 ```
 
-Works with Claude Code, Claude Desktop, Codex, Cursor, OpenCode, Pi, omp, and Pythinker.
+[Verdict](https://github.com/PyModel/verdict) is the macOS menu bar app that runs the model on Apple silicon. Nothing leaves your Mac unless you turn on network access for your other Macs.
 
 <a href="https://github.com/PyModel/niblet-skill-mcp"><img src="niblet-card.svg" alt="niblet-skill-mcp: real screen references and a design skill for coding agents that build UI. Contract, build, check." width="100%" /></a>
 
@@ -35,7 +34,8 @@ The skill works alone. The server adds real screens, licensed fonts and icons, a
 
 ### Agent judgment and verification
 
-- [**jev-judge-mcp**](https://github.com/PyModel/jev-judge-mcp): verify, screen, rank, decide, and gate with typed verdicts; policy picks auto, review, or escalate
+- [**verdict**](https://github.com/PyModel/verdict): macOS menu bar app that runs Decider Flash v1.3 locally and serves the Decisions API
+- [**verdict-mcp**](https://github.com/PyModel/verdict-mcp): verify, screen, rank, decide, and gate with typed verdicts from the local model; policy picks auto, review, or escalate
 - [**jev-skill**](https://github.com/PyModel/jev-skill): agent skill for building Jev decisions into your own app
 - [**code-max**](https://github.com/PyModel/code-max): requires real test evidence before an agent claims done
 - [**done-means-done**](https://github.com/PyModel/done-means-done): a task record and Stop hook that send agents back to unfinished work
