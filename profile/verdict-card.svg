@@ -1,118 +1,106 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Verdict, with a blue check-mark seal: local judgment tools for coding agents, running Decider Flash v1.3 on your Mac. Check: verify, screen, noul. Find: find, classify, rerank. Decide: decide, compare, extract. Ship: review, gate, audit.">
   <defs>
     <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#e07a68"/>
-      <stop offset="0.38" stop-color="#d9b26a"/>
-      <stop offset="0.72" stop-color="#9fbf8c"/>
-      <stop offset="1" stop-color="#7fb5b2"/>
+      <stop offset="0" stop-color="#E3E8F1"/>
+      <stop offset="1" stop-color="#9DAFEF"/>
     </linearGradient>
     <linearGradient id="brandDiag" gradientUnits="userSpaceOnUse" x1="104" y1="92" x2="280" y2="268">
-      <stop offset="0" stop-color="#e07a68"/>
-      <stop offset="0.45" stop-color="#d9b26a"/>
-      <stop offset="1" stop-color="#9fbf8c"/>
+      <stop offset="0" stop-color="#9DAFEF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#536D9B" stop-opacity="0.7"/>
     </linearGradient>
     <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#e07a68" stop-opacity="0.85"/>
-      <stop offset="0.35" stop-color="#d9b26a" stop-opacity="0.35"/>
-      <stop offset="0.65" stop-color="#9fbf8c" stop-opacity="0.2"/>
-      <stop offset="1" stop-color="#7fb5b2" stop-opacity="0.75"/>
+      <stop offset="0" stop-color="#536D9B" stop-opacity="0.75"/>
+      <stop offset="0.5" stop-color="#9DAFEF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#536D9B" stop-opacity="0.6"/>
     </linearGradient>
     <linearGradient id="rail" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#e07a68"/>
-      <stop offset="0.33" stop-color="#d9b26a"/>
-      <stop offset="0.66" stop-color="#9fbf8c"/>
-      <stop offset="1" stop-color="#7fb5b2"/>
+      <stop offset="0" stop-color="#9DAFEF"/>
+      <stop offset="0.33" stop-color="#79B7DF"/>
+      <stop offset="0.66" stop-color="#80C7AA"/>
+      <stop offset="1" stop-color="#C2B1E7"/>
     </linearGradient>
-    <radialGradient id="glowA" cx="170" cy="40" r="560" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#e07a68" stop-opacity="0.26"/>
-      <stop offset="0.5" stop-color="#d9b26a" stop-opacity="0.07"/>
-      <stop offset="1" stop-color="#d9b26a" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowB" cx="1180" cy="360" r="520" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#7fb5b2" stop-opacity="0.2"/>
-      <stop offset="0.55" stop-color="#9fbf8c" stop-opacity="0.05"/>
-      <stop offset="1" stop-color="#9fbf8c" stop-opacity="0"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141C27"/>
+      <stop offset="1" stop-color="#0D1119"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="192" cy="180" r="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#536D9B" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#536D9B" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="medal" cx="0.5" cy="0.38" r="0.62">
-      <stop offset="0" stop-color="#1c1311"/>
-      <stop offset="1" stop-color="#080707"/>
+      <stop offset="0" stop-color="#141C27"/>
+      <stop offset="1" stop-color="#0D1119"/>
     </radialGradient>
-    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1.1" fill="#ffffff" fill-opacity="0.05"/>
-    </pattern>
     <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="14"/>
     </filter>
     <clipPath id="card"><rect width="1280" height="360" rx="24"/></clipPath>
   </defs>
   <g clip-path="url(#card)">
-    <rect width="1280" height="360" fill="#050505"/>
-    <rect width="1280" height="360" fill="url(#dots)"/>
+    <rect width="1280" height="360" fill="url(#bg)"/>
     <rect width="1280" height="360" fill="url(#glowA)"/>
-    <rect width="1280" height="360" fill="url(#glowB)"/>
-    <rect x="0" y="0" width="1280" height="3" fill="url(#brand)"/>
   </g>
-  <rect x="1" y="1" width="1278" height="358" rx="23" fill="none" stroke="url(#rim)" stroke-width="2"/>
+  <rect x="1" y="1" width="1278" height="358" rx="23" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
   <g>
-    <circle cx="192" cy="180" r="100" fill="#3478f6" fill-opacity="0.22" filter="url(#soft)"/>
+    <circle cx="192" cy="180" r="100" fill="#3478f6" fill-opacity="0.14" filter="url(#soft)"/>
     <circle cx="192" cy="180" r="92" fill="url(#medal)"/>
     <circle cx="192" cy="180" r="92" fill="none" stroke="url(#brandDiag)" stroke-width="3"/>
-    <circle cx="192" cy="180" r="81" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.5" stroke-dasharray="2 6"/>
+    <circle cx="192" cy="180" r="81" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1.5" stroke-dasharray="2 6"/>
     <path d="M249.00 180.00 L248.97 180.75 L248.87 181.49 L248.71 182.23 L248.49 182.96 L248.21 183.68 L247.87 184.40 L247.48 185.10 L247.04 185.79 L246.56 186.46 L246.03 187.11 L245.47 187.75 L244.89 188.38 L244.27 188.98 L243.64 189.57 L243.00 190.14 L242.35 190.70 L241.70 191.25 L241.06 191.78 L240.43 192.30 L239.81 192.81 L239.22 193.32 L238.65 193.82 L238.11 194.32 L237.61 194.82 L237.14 195.32 L236.71 195.83 L236.32 196.35 L235.98 196.88 L235.68 197.43 L235.42 197.99 L235.21 198.56 L235.04 199.16 L234.90 199.78 L234.81 200.42 L234.75 201.08 L234.73 201.77 L234.73 202.48 L234.76 203.22 L234.81 203.97 L234.87 204.75 L234.94 205.55 L235.02 206.36 L235.10 207.19 L235.17 208.04 L235.24 208.89 L235.29 209.75 L235.31 210.61 L235.32 211.47 L235.29 212.33 L235.24 213.18 L235.14 214.01 L235.01 214.83 L234.84 215.63 L234.62 216.40 L234.35 217.14 L234.04 217.85 L233.68 218.53 L233.27 219.16 L232.81 219.75 L232.31 220.31 L231.75 220.81 L231.16 221.27 L230.53 221.68 L229.85 222.04 L229.14 222.35 L228.40 222.62 L227.63 222.84 L226.83 223.01 L226.01 223.14 L225.18 223.24 L224.33 223.29 L223.47 223.32 L222.61 223.31 L221.75 223.29 L220.89 223.24 L220.04 223.17 L219.19 223.10 L218.36 223.02 L217.55 222.94 L216.75 222.87 L215.97 222.81 L215.22 222.76 L214.48 222.73 L213.77 222.73 L213.08 222.75 L212.42 222.81 L211.78 222.90 L211.16 223.04 L210.56 223.21 L209.99 223.42 L209.43 223.68 L208.88 223.98 L208.35 224.32 L207.83 224.71 L207.32 225.14 L206.82 225.61 L206.32 226.11 L205.82 226.65 L205.32 227.22 L204.81 227.81 L204.30 228.43 L203.78 229.06 L203.25 229.70 L202.70 230.35 L202.14 231.00 L201.57 231.64 L200.98 232.27 L200.38 232.89 L199.75 233.47 L199.11 234.03 L198.46 234.56 L197.79 235.04 L197.10 235.48 L196.40 235.87 L195.68 236.21 L194.96 236.49 L194.23 236.71 L193.49 236.87 L192.75 236.97 L192.00 237.00 L191.25 236.97 L190.51 236.87 L189.77 236.71 L189.04 236.49 L188.32 236.21 L187.60 235.87 L186.90 235.48 L186.21 235.04 L185.54 234.56 L184.89 234.03 L184.25 233.47 L183.62 232.89 L183.02 232.27 L182.43 231.64 L181.86 231.00 L181.30 230.35 L180.75 229.70 L180.22 229.06 L179.70 228.43 L179.19 227.81 L178.68 227.22 L178.18 226.65 L177.68 226.11 L177.18 225.61 L176.68 225.14 L176.17 224.71 L175.65 224.32 L175.12 223.98 L174.57 223.68 L174.01 223.42 L173.44 223.21 L172.84 223.04 L172.22 222.90 L171.58 222.81 L170.92 222.75 L170.23 222.73 L169.52 222.73 L168.78 222.76 L168.03 222.81 L167.25 222.87 L166.45 222.94 L165.64 223.02 L164.81 223.10 L163.96 223.17 L163.11 223.24 L162.25 223.29 L161.39 223.31 L160.53 223.32 L159.67 223.29 L158.82 223.24 L157.99 223.14 L157.17 223.01 L156.37 222.84 L155.60 222.62 L154.86 222.35 L154.15 222.04 L153.47 221.68 L152.84 221.27 L152.25 220.81 L151.69 220.31 L151.19 219.75 L150.73 219.16 L150.32 218.53 L149.96 217.85 L149.65 217.14 L149.38 216.40 L149.16 215.63 L148.99 214.83 L148.86 214.01 L148.76 213.18 L148.71 212.33 L148.68 211.47 L148.69 210.61 L148.71 209.75 L148.76 208.89 L148.83 208.04 L148.90 207.19 L148.98 206.36 L149.06 205.55 L149.13 204.75 L149.19 203.97 L149.24 203.22 L149.27 202.48 L149.27 201.77 L149.25 201.08 L149.19 200.42 L149.10 199.78 L148.96 199.16 L148.79 198.56 L148.58 197.99 L148.32 197.43 L148.02 196.88 L147.68 196.35 L147.29 195.83 L146.86 195.32 L146.39 194.82 L145.89 194.32 L145.35 193.82 L144.78 193.32 L144.19 192.81 L143.57 192.30 L142.94 191.78 L142.30 191.25 L141.65 190.70 L141.00 190.14 L140.36 189.57 L139.73 188.98 L139.11 188.38 L138.53 187.75 L137.97 187.11 L137.44 186.46 L136.96 185.79 L136.52 185.10 L136.13 184.40 L135.79 183.68 L135.51 182.96 L135.29 182.23 L135.13 181.49 L135.03 180.75 L135.00 180.00 L135.03 179.25 L135.13 178.51 L135.29 177.77 L135.51 177.04 L135.79 176.32 L136.13 175.60 L136.52 174.90 L136.96 174.21 L137.44 173.54 L137.97 172.89 L138.53 172.25 L139.11 171.62 L139.73 171.02 L140.36 170.43 L141.00 169.86 L141.65 169.30 L142.30 168.75 L142.94 168.22 L143.57 167.70 L144.19 167.19 L144.78 166.68 L145.35 166.18 L145.89 165.68 L146.39 165.18 L146.86 164.68 L147.29 164.17 L147.68 163.65 L148.02 163.12 L148.32 162.57 L148.58 162.01 L148.79 161.44 L148.96 160.84 L149.10 160.22 L149.19 159.58 L149.25 158.92 L149.27 158.23 L149.27 157.52 L149.24 156.78 L149.19 156.03 L149.13 155.25 L149.06 154.45 L148.98 153.64 L148.90 152.81 L148.83 151.96 L148.76 151.11 L148.71 150.25 L148.69 149.39 L148.68 148.53 L148.71 147.67 L148.76 146.82 L148.86 145.99 L148.99 145.17 L149.16 144.37 L149.38 143.60 L149.65 142.86 L149.96 142.15 L150.32 141.47 L150.73 140.84 L151.19 140.25 L151.69 139.69 L152.25 139.19 L152.84 138.73 L153.47 138.32 L154.15 137.96 L154.86 137.65 L155.60 137.38 L156.37 137.16 L157.17 136.99 L157.99 136.86 L158.82 136.76 L159.67 136.71 L160.53 136.68 L161.39 136.69 L162.25 136.71 L163.11 136.76 L163.96 136.83 L164.81 136.90 L165.64 136.98 L166.45 137.06 L167.25 137.13 L168.03 137.19 L168.78 137.24 L169.52 137.27 L170.23 137.27 L170.92 137.25 L171.58 137.19 L172.22 137.10 L172.84 136.96 L173.44 136.79 L174.01 136.58 L174.57 136.32 L175.12 136.02 L175.65 135.68 L176.17 135.29 L176.68 134.86 L177.18 134.39 L177.68 133.89 L178.18 133.35 L178.68 132.78 L179.19 132.19 L179.70 131.57 L180.22 130.94 L180.75 130.30 L181.30 129.65 L181.86 129.00 L182.43 128.36 L183.02 127.73 L183.62 127.11 L184.25 126.53 L184.89 125.97 L185.54 125.44 L186.21 124.96 L186.90 124.52 L187.60 124.13 L188.32 123.79 L189.04 123.51 L189.77 123.29 L190.51 123.13 L191.25 123.03 L192.00 123.00 L192.75 123.03 L193.49 123.13 L194.23 123.29 L194.96 123.51 L195.68 123.79 L196.40 124.13 L197.10 124.52 L197.79 124.96 L198.46 125.44 L199.11 125.97 L199.75 126.53 L200.38 127.11 L200.98 127.73 L201.57 128.36 L202.14 129.00 L202.70 129.65 L203.25 130.30 L203.78 130.94 L204.30 131.57 L204.81 132.19 L205.32 132.78 L205.82 133.35 L206.32 133.89 L206.82 134.39 L207.32 134.86 L207.83 135.29 L208.35 135.68 L208.88 136.02 L209.43 136.32 L209.99 136.58 L210.56 136.79 L211.16 136.96 L211.78 137.10 L212.42 137.19 L213.08 137.25 L213.77 137.27 L214.48 137.27 L215.22 137.24 L215.97 137.19 L216.75 137.13 L217.55 137.06 L218.36 136.98 L219.19 136.90 L220.04 136.83 L220.89 136.76 L221.75 136.71 L222.61 136.69 L223.47 136.68 L224.33 136.71 L225.18 136.76 L226.01 136.86 L226.83 136.99 L227.63 137.16 L228.40 137.38 L229.14 137.65 L229.85 137.96 L230.53 138.32 L231.16 138.73 L231.75 139.19 L232.31 139.69 L232.81 140.25 L233.27 140.84 L233.68 141.47 L234.04 142.15 L234.35 142.86 L234.62 143.60 L234.84 144.37 L235.01 145.17 L235.14 145.99 L235.24 146.82 L235.29 147.67 L235.32 148.53 L235.31 149.39 L235.29 150.25 L235.24 151.11 L235.17 151.96 L235.10 152.81 L235.02 153.64 L234.94 154.45 L234.87 155.25 L234.81 156.03 L234.76 156.78 L234.73 157.52 L234.73 158.23 L234.75 158.92 L234.81 159.58 L234.90 160.22 L235.04 160.84 L235.21 161.44 L235.42 162.01 L235.68 162.57 L235.98 163.12 L236.32 163.65 L236.71 164.17 L237.14 164.68 L237.61 165.18 L238.11 165.68 L238.65 166.18 L239.22 166.68 L239.81 167.19 L240.43 167.70 L241.06 168.22 L241.70 168.75 L242.35 169.30 L243.00 169.86 L243.64 170.43 L244.27 171.02 L244.89 171.62 L245.47 172.25 L246.03 172.89 L246.56 173.54 L247.04 174.21 L247.48 174.90 L247.87 175.60 L248.21 176.32 L248.49 177.04 L248.71 177.77 L248.87 178.51 L248.97 179.25 Z" fill="#3478f6"/>
-    <path d="M168 181 L 185 198 L 216 162" fill="none" stroke="#050505" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="232" cy="141" r="12" fill="#30d158" stroke="#050505" stroke-width="5"/>
+    <path d="M168 181 L 185 198 L 216 162" fill="none" stroke="#0D1119" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="232" cy="141" r="12" fill="#30d158" stroke="#0D1119" stroke-width="5"/>
   </g>
   <text x="326" y="152" fill="url(#brand)" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.5" textLength="220" lengthAdjust="spacingAndGlyphs">verdict</text>
-  <text x="328" y="194" fill="#e4e4e7" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="500">Local judgment tools for coding agents</text>
-  <text x="328" y="228" fill="#8b8b96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="0.4">Decider Flash v1.3 <tspan fill="#52525b">·</tspan> on your Mac <tspan fill="#52525b">·</tspan> over MCP</text>
-  <rect x="328" y="248" width="74" height="30" rx="15" fill="#9fbf8c" fill-opacity="0.12" stroke="#9fbf8c" stroke-opacity="0.6"/>
-  <circle cx="344" cy="263" r="4" fill="#9fbf8c"/>
-  <text x="356" y="268" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">auto</text>
-  <rect x="412" y="248" width="90" height="30" rx="15" fill="#d9b26a" fill-opacity="0.12" stroke="#d9b26a" stroke-opacity="0.6"/>
-  <circle cx="428" cy="263" r="4" fill="#d9b26a"/>
-  <text x="440" y="268" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">review</text>
-  <rect x="512" y="248" width="107" height="30" rx="15" fill="#e07a68" fill-opacity="0.12" stroke="#e07a68" stroke-opacity="0.6"/>
-  <circle cx="528" cy="263" r="4" fill="#e07a68"/>
-  <text x="540" y="268" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">escalate</text>
-  <rect x="784" y="50" width="444" height="260" rx="20" fill="#ffffff" fill-opacity="0.035" stroke="#ffffff" stroke-opacity="0.1"/>
-  <text x="810" y="84" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2">PIPELINE</text>
-  <text x="1202" y="84" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1">12 tools</text>
-  <path d="M804 98 H1208" stroke="#ffffff" stroke-opacity="0.07"/>
-  <path d="M816 134 V284" stroke="url(#rail)" stroke-width="2" stroke-opacity="0.55"/>
-  <circle cx="816" cy="134" r="9" fill="#e07a68" fill-opacity="0.18"/>
-  <circle cx="816" cy="134" r="4.5" fill="#e07a68"/>
-  <text x="838" y="138" fill="#e07a68" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.8">CHECK</text>
-  <rect x="924" y="119" width="77" height="30" rx="15" fill="#e07a68" fill-opacity="0.1" stroke="#e07a68" stroke-opacity="0.5"/>
-  <text x="962.5" y="139" text-anchor="middle" fill="#f4f4f5" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">verify</text>
-  <rect x="1009" y="119" width="77" height="30" rx="15" fill="#e07a68" fill-opacity="0.1" stroke="#e07a68" stroke-opacity="0.5"/>
-  <text x="1047.5" y="139" text-anchor="middle" fill="#f4f4f5" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">screen</text>
-  <rect x="1094" y="119" width="62" height="30" rx="15" fill="#e07a68" fill-opacity="0.1" stroke="#e07a68" stroke-opacity="0.5"/>
-  <text x="1125.0" y="139" text-anchor="middle" fill="#f4f4f5" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">noul</text>
-  <circle cx="816" cy="184" r="9" fill="#d9b26a" fill-opacity="0.18"/>
-  <circle cx="816" cy="184" r="4.5" fill="#d9b26a"/>
-  <text x="838" y="188" fill="#d9b26a" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.8">FIND</text>
-  <rect x="924" y="169" width="62" height="30" rx="15" fill="#d9b26a" fill-opacity="0.1" stroke="#d9b26a" stroke-opacity="0.5"/>
-  <text x="955.0" y="189" text-anchor="middle" fill="#f4f4f5" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">find</text>
-  <rect x="994" y="169" width="93" height="30" rx="15" fill="#d9b26a" fill-opacity="0.1" stroke="#d9b26a" stroke-opacity="0.5"/>
-  <text x="1040.5" y="189" text-anchor="middle" fill="#f4f4f5" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">classify</text>
-  <rect x="1095" y="169" width="77" height="30" rx="15" fill="#d9b26a" fill-opacity="0.1" stroke="#d9b26a" stroke-opacity="0.5"/>
-  <text x="1133.5" y="189" text-anchor="middle" fill="#f4f4f5" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">rerank</text>
-  <circle cx="816" cy="234" r="9" fill="#9fbf8c" fill-opacity="0.18"/>
-  <circle cx="816" cy="234" r="4.5" fill="#9fbf8c"/>
-  <text x="838" y="238" fill="#9fbf8c" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.8">DECIDE</text>
-  <rect x="924" y="219" width="77" height="30" rx="15" fill="#9fbf8c" fill-opacity="0.1" stroke="#9fbf8c" stroke-opacity="0.5"/>
-  <text x="962.5" y="239" text-anchor="middle" fill="#f4f4f5" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">decide</text>
-  <rect x="1009" y="219" width="85" height="30" rx="15" fill="#9fbf8c" fill-opacity="0.1" stroke="#9fbf8c" stroke-opacity="0.5"/>
-  <text x="1051.5" y="239" text-anchor="middle" fill="#f4f4f5" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">compare</text>
-  <rect x="1102" y="219" width="85" height="30" rx="15" fill="#9fbf8c" fill-opacity="0.1" stroke="#9fbf8c" stroke-opacity="0.5"/>
-  <text x="1144.5" y="239" text-anchor="middle" fill="#f4f4f5" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">extract</text>
-  <circle cx="816" cy="284" r="9" fill="#7fb5b2" fill-opacity="0.18"/>
-  <circle cx="816" cy="284" r="4.5" fill="#7fb5b2"/>
-  <text x="838" y="288" fill="#7fb5b2" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.8">SHIP</text>
-  <rect x="924" y="269" width="77" height="30" rx="15" fill="#7fb5b2" fill-opacity="0.1" stroke="#7fb5b2" stroke-opacity="0.5"/>
-  <text x="962.5" y="289" text-anchor="middle" fill="#f4f4f5" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">review</text>
-  <rect x="1009" y="269" width="62" height="30" rx="15" fill="#7fb5b2" fill-opacity="0.1" stroke="#7fb5b2" stroke-opacity="0.5"/>
-  <text x="1040.0" y="289" text-anchor="middle" fill="#f4f4f5" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">gate</text>
-  <rect x="1079" y="269" width="70" height="30" rx="15" fill="#7fb5b2" fill-opacity="0.1" stroke="#7fb5b2" stroke-opacity="0.5"/>
-  <text x="1114.0" y="289" text-anchor="middle" fill="#f4f4f5" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">audit</text>
+  <text x="328" y="194" fill="#E3E8F1" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="500">Local judgment tools for coding agents</text>
+  <text x="328" y="228" fill="#8A97AD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="0.4">Decider Flash v1.3 <tspan fill="#536D9B">·</tspan> on your Mac <tspan fill="#536D9B">·</tspan> over MCP</text>
+  <rect x="328" y="248" width="74" height="30" rx="15" fill="#6FC293" fill-opacity="0.08" stroke="#6FC293" stroke-opacity="0.45"/>
+  <circle cx="344" cy="263" r="4" fill="#6FC293"/>
+  <text x="356" y="268" fill="#6FC293" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">auto</text>
+  <rect x="412" y="248" width="90" height="30" rx="15" fill="#D8B36A" fill-opacity="0.08" stroke="#D8B36A" stroke-opacity="0.45"/>
+  <circle cx="428" cy="263" r="4" fill="#D8B36A"/>
+  <text x="440" y="268" fill="#D8B36A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">review</text>
+  <rect x="512" y="248" width="107" height="30" rx="15" fill="#D6837A" fill-opacity="0.08" stroke="#D6837A" stroke-opacity="0.45"/>
+  <circle cx="528" cy="263" r="4" fill="#D6837A"/>
+  <text x="540" y="268" fill="#D6837A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">escalate</text>
+  <rect x="784" y="50" width="444" height="260" rx="20" fill="#141C27" fill-opacity="0.75" stroke="#536D9B" stroke-opacity="0.35"/>
+  <text x="810" y="84" fill="#7D8AA3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2">PIPELINE</text>
+  <text x="1202" y="84" text-anchor="end" fill="#7D8AA3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1">12 tools</text>
+  <path d="M804 98 H1208" stroke="#536D9B" stroke-opacity="0.25"/>
+  <path d="M816 134 V284" stroke="url(#rail)" stroke-width="1.5" stroke-opacity="0.4"/>
+  <circle cx="816" cy="134" r="9" fill="#9DAFEF" fill-opacity="0.16"/>
+  <circle cx="816" cy="134" r="4.5" fill="#9DAFEF"/>
+  <text x="838" y="138" fill="#9DAFEF" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.8">CHECK</text>
+  <rect x="924" y="119" width="77" height="30" rx="15" fill="#0D1119" fill-opacity="0.6" stroke="#536D9B" stroke-opacity="0.5"/>
+  <text x="962.5" y="139" text-anchor="middle" fill="#E3E8F1" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">verify</text>
+  <rect x="1009" y="119" width="77" height="30" rx="15" fill="#0D1119" fill-opacity="0.6" stroke="#536D9B" stroke-opacity="0.5"/>
+  <text x="1047.5" y="139" text-anchor="middle" fill="#E3E8F1" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">screen</text>
+  <rect x="1094" y="119" width="62" height="30" rx="15" fill="#0D1119" fill-opacity="0.6" stroke="#536D9B" stroke-opacity="0.5"/>
+  <text x="1125.0" y="139" text-anchor="middle" fill="#E3E8F1" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">noul</text>
+  <circle cx="816" cy="184" r="9" fill="#79B7DF" fill-opacity="0.16"/>
+  <circle cx="816" cy="184" r="4.5" fill="#79B7DF"/>
+  <text x="838" y="188" fill="#79B7DF" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.8">FIND</text>
+  <rect x="924" y="169" width="62" height="30" rx="15" fill="#0D1119" fill-opacity="0.6" stroke="#536D9B" stroke-opacity="0.5"/>
+  <text x="955.0" y="189" text-anchor="middle" fill="#E3E8F1" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">find</text>
+  <rect x="994" y="169" width="93" height="30" rx="15" fill="#0D1119" fill-opacity="0.6" stroke="#536D9B" stroke-opacity="0.5"/>
+  <text x="1040.5" y="189" text-anchor="middle" fill="#E3E8F1" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">classify</text>
+  <rect x="1095" y="169" width="77" height="30" rx="15" fill="#0D1119" fill-opacity="0.6" stroke="#536D9B" stroke-opacity="0.5"/>
+  <text x="1133.5" y="189" text-anchor="middle" fill="#E3E8F1" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">rerank</text>
+  <circle cx="816" cy="234" r="9" fill="#80C7AA" fill-opacity="0.16"/>
+  <circle cx="816" cy="234" r="4.5" fill="#80C7AA"/>
+  <text x="838" y="238" fill="#80C7AA" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.8">DECIDE</text>
+  <rect x="924" y="219" width="77" height="30" rx="15" fill="#0D1119" fill-opacity="0.6" stroke="#536D9B" stroke-opacity="0.5"/>
+  <text x="962.5" y="239" text-anchor="middle" fill="#E3E8F1" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">decide</text>
+  <rect x="1009" y="219" width="85" height="30" rx="15" fill="#0D1119" fill-opacity="0.6" stroke="#536D9B" stroke-opacity="0.5"/>
+  <text x="1051.5" y="239" text-anchor="middle" fill="#E3E8F1" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">compare</text>
+  <rect x="1102" y="219" width="85" height="30" rx="15" fill="#0D1119" fill-opacity="0.6" stroke="#536D9B" stroke-opacity="0.5"/>
+  <text x="1144.5" y="239" text-anchor="middle" fill="#E3E8F1" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">extract</text>
+  <circle cx="816" cy="284" r="9" fill="#C2B1E7" fill-opacity="0.16"/>
+  <circle cx="816" cy="284" r="4.5" fill="#C2B1E7"/>
+  <text x="838" y="288" fill="#C2B1E7" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.8">SHIP</text>
+  <rect x="924" y="269" width="77" height="30" rx="15" fill="#0D1119" fill-opacity="0.6" stroke="#536D9B" stroke-opacity="0.5"/>
+  <text x="962.5" y="289" text-anchor="middle" fill="#E3E8F1" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">review</text>
+  <rect x="1009" y="269" width="62" height="30" rx="15" fill="#0D1119" fill-opacity="0.6" stroke="#536D9B" stroke-opacity="0.5"/>
+  <text x="1040.0" y="289" text-anchor="middle" fill="#E3E8F1" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">gate</text>
+  <rect x="1079" y="269" width="70" height="30" rx="15" fill="#0D1119" fill-opacity="0.6" stroke="#536D9B" stroke-opacity="0.5"/>
+  <text x="1114.0" y="289" text-anchor="middle" fill="#E3E8F1" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">audit</text>
 </svg>
