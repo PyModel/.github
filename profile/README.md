@@ -76,7 +76,7 @@ The skill works alone. The server adds real screens, licensed fonts and icons, a
 
 ### Apps and utilities
 
-- [**ProxyPort**](https://github.com/PyModel/ProxyPort): macOS menu bar monitor for every port your coding agents and dev servers hold open
+- [**ProxyPort**](https://github.com/PyModel/ProxyPort): macOS menu bar monitor for every port your coding agents and dev servers hold open (closed source; downloads, changelog, and issues)
 - [**watermark-remover**](https://github.com/PyModel/watermark-remover): cleaner for hidden Unicode, token watermarks, and C2PA/EXIF metadata in your files
 
 ## Work with us
