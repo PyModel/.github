@@ -15,7 +15,7 @@ Open-source tools for coding agents, UI engineering, and verifiable AI workflows
 <a href="https://github.com/PyModel/verdict"><img src="verdict-card.svg" alt="Verdict: local judgment tools for coding agents. Decider Flash v1.3 runs on your Mac and answers over MCP: auto, review, or escalate." width="100%" /></a>
 
 ```sh
-npm install -g @pymodel/verdict-mcp                                   # 12 judgment tools over MCP
+npm install -g @pymodel/verdict-mcp@latest
 claude mcp add verdict -e JEV_API_BASE_URL=http://127.0.0.1:8012/v1/systemone -- verdict-mcp
 ```
 
